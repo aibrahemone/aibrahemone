@@ -73,26 +73,14 @@ This GitHub is a practical extension of my content:
 
 ## Recommended Repositories
 
-These are key projects that represent the core learning journey:
-
-### 🚀 Streaming Simulator (Real-time Data Systems)
-> A hands-on environment to understand how streaming systems behave under real-world conditions.
-
-📌 Repository: *Coming soon*
-
----
 
 ### 🤖 Agentic Data Pipeline
 > End-to-end intelligent pipeline that combines data ingestion, transformation, and AI-driven decision layers.
-
-📌 Repository: *Coming soon*
 
 ---
 
 ### 📊 Data Engineering Fundamentals Lab
 > Structured labs covering ingestion, transformation, modeling, and orchestration concepts.
-
-📌 Repository: *Coming soon*
 
 ---
 
